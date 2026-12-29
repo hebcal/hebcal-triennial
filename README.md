@@ -29,7 +29,8 @@ $ npm install @hebcal/triennial
 
 ## Synopsis
 ```javascript
-import {HebrewCalendar, HDate, Event} from '@hebcal/core';
+import {HebrewCalendar, Event} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {formatAliyahWithBook} from '@hebcal/leyning';
 import {getTriennialForParshaHaShavua} from '@hebcal/triennial';
 
